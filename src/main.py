@@ -1,8 +1,15 @@
 from parser import *
+from stack import *
+
+parser = Parser("cat.manhattan")
+stack = Stack()
+grid = []
+
+def init():
+    global grid
+    grid = parser.parse()
 
 def main():
-    parser = Parser("cat.manhattan")
-    grid = parser.parse()
-    print(grid)
-
+    init()
+    print(grid[0][0])
 main()
