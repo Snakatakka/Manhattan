@@ -1,8 +1,9 @@
 from parser import *
 from stack import *
 from pointer import *
+import sys
 
-parser = Parser("fourfunctioncalculator.manhattan")
+parser = Parser(sys.argv[1])
 stack = Stack()
 pointer = Pointer(0, 0)
 grid = []
