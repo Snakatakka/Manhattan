@@ -11,6 +11,9 @@ class Pointer:
     y = None
     current_direction = Direction.RIGHT
 
+    def get_direction(self):
+        return (self.current_direction.value[0], self.current_direction.value[1])
+
     def __init__(self, x, y):
         self.x = x
         self.y = y
@@ -32,3 +35,44 @@ class Pointer:
             self.current_direction = self.Direction.UP
         else:
             self.current_direction = self.Direction.DOWN
+    
+    def right_slash(self):
+        if self.current_direction == self.Direction.LEFT:
+            self.change_direction("up")
+        elif self.current_direction == self.Direction.RIGHT:
+            self.change_direction("down")
+        elif self.current_direction == self.Direction.UP:
+            self.change_direction("left")
+        else:
+            self.change_direction("right")
+    
+    def left_slash(self):
+        if self.current_direction == self.Direction.LEFT:
+            self.change_direction("down")
+        elif self.current_direction == self.Direction.RIGHT:
+            self.change_direction("up")
+        elif self.current_direction == self.Direction.UP:
+            self.change_direction("right")
+        else:
+            self.change_direction("left")
+
+    
+    def make_left(self):
+        if self.current_direction == self.Direction.LEFT:
+            self.change_direction("up")
+        elif self.current_direction == self.Direction.RIGHT:
+            self.change_direction("down")
+        elif self.current_direction == self.Direction.UP:
+            self.change_direction("left")
+        else:
+            self.change_direction("right")
+    
+    def make_right(self):
+        if self.current_direction == self.Direction.LEFT:
+            self.change_direction("up")
+        elif self.current_direction == self.Direction.RIGHT:
+            self.change_direction("down")
+        elif self.current_direction == self.Direction.UP:
+            self.change_direction("right")
+        else:
+            self.change_direction("left")
