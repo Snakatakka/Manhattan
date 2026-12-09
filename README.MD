@@ -1,5 +1,7 @@
 # Manhattan
 
+![Manhattan Code](https://cdn.hackclub.com/01a258e9-abfa-7594-b4bf-5fe3b81d5a0a/ManhattanExample.png)
+
 ## What is Manhattan?
 
 Manhattan is a stack-based, multi-dimensional esoteric programming language. As an esolang, Manhattan was designed to be as weird as possible to program in.
@@ -14,7 +16,7 @@ Manhattan was designed for and on a Windows system, so it'll work best on one of
 
 ## How do I program in Manhattan?
 
-You can view the syntax and documentation for Manhattan on it's [page on the esolangs wiki]("https://esolangs.org/wiki/Manhattan") to learn what the commands in Manhattan actually do, as well as look in the examples directory for some programs written in Manhattan.
+You can view the syntax and documentation for Manhattan on it's [page on the esolangs wiki](https://esolangs.org/wiki/Manhattan) to learn what the commands in Manhattan actually do, as well as look in the examples directory for some programs written in Manhattan.
 
 The standard file extension for manhattan is <code>.manhattan</code>, but you can use any extension as long as it'll be treated as a text file.
 
